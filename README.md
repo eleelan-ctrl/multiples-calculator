@@ -31,4 +31,6 @@ while True:
             print("Invalid! Try again!")
     
     main()
+    # I've noticed that when I put certain decimal numbers down (etc: 3.3), then sometimes it returns a long decimal. How do I fix it?
+    # For example: 3.3*3 = 9.899999999999, not 9.9
 ```
